@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>العلاج الفردي | سكينة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600&family=El+Messiri:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#8fae9b;--sage-d:#3f5b4c;--cream:#fbf7ef;--beige:#efe6d6;--blush:#f6dcd7;--ink:#2b3a32;--muted:#5f6f66;--card:#fff;--shadow:0 10px 30px rgba(63,91,76,.10);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--cream:#1c2420;--beige:#252f29;--blush:#3a2e2e;--ink:#eef2ec;--muted:#b4c0b8;--card:#2a352e;--sage-d:#a9c7b4;--shadow:0 10px 30px rgba(0,0,0,.3);color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.8 Cairo,system-ui,sans-serif}
+h1,h2,h3{font-family:"El Messiri",Cairo,serif;font-weight:600;line-height:1.3;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px)}p{margin:0 0 1em}
+section{padding:90px 24px}.wrap{max-width:1160px;margin:auto}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--sage-d);color:#fff;font:600 17px Cairo;padding:14px 34px;border-radius:999px;text-decoration:none;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(63,91,76,.3)}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.sh{max-width:620px;margin-bottom:44px}.sh p{color:var(--muted)}
+.hero{padding-top:56px;background:linear-gradient(200deg,var(--cream) 55%,var(--blush))}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(44px,7vw,80px);animation:rise 1s both}
+.hero .sub{font:500 clamp(20px,2.4vw,26px)/1.5 "El Messiri";color:var(--sage-d);animation:rise 1s .15s both}
+.hero p{color:var(--muted);max-width:480px}.hero .btn{animation:rise 1s .3s both}
+.art{border-radius:200px 200px 32px 32px;overflow:hidden;box-shadow:var(--shadow);background:var(--beige);aspect-ratio:5/4.4}
+.art svg{width:100%;height:100%;display:block}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ch{position:relative;background:var(--card);border-radius:28px;padding:28px;min-height:220px;box-shadow:var(--shadow);cursor:pointer;overflow:hidden;border:0;text-align:right;font:inherit;color:inherit;transition:transform .3s}
+.ch:nth-child(2),.ch:nth-child(5){margin-top:28px}.ch:hover{transform:translateY(-6px)}
+.ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;margin-bottom:16px}
+.ch h3{font-size:22px}
+.more{position:absolute;inset:0;background:var(--sage-d);color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:center;transform:translateY(101%);transition:transform .45s cubic-bezier(.2,.8,.2,1);font-size:16px}
+.more b{font:600 22px "El Messiri";margin-bottom:6px}
+.ch:hover .more,.ch.open .more,.ch:focus-visible .more{transform:none}
+.signs{background:var(--beige)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.tab{border:0;background:var(--card);color:var(--ink);font:500 16px Cairo;padding:10px 24px;border-radius:99px;cursor:pointer;transition:.25s}
+.tab.on{background:var(--sage-d);color:#fff}
+.panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;background:var(--card);border-radius:34px;padding:28px;box-shadow:var(--shadow);align-items:center}
+.scene{border-radius:26px;aspect-ratio:1;display:grid;place-items:center;transition:background .5s}
+.scene svg{width:62%;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cols h3{font-size:20px;color:var(--sage-d)}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px;color:var(--muted)}
+.cols li{padding:5px 22px 5px 0;position:relative}
+.cols li:before{content:"";position:absolute;right:0;top:15px;width:9px;height:9px;border-radius:50%;background:var(--sage)}
+.cols div:last-child li:before{background:#e8a1a0}
+.note{font-size:14px;color:var(--muted);margin:22px 0 0;background:var(--blush);padding:12px 18px;border-radius:16px}
+.todo{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
+.bar{height:12px;background:var(--beige);border-radius:9px;overflow:hidden;margin:18px 0 8px}
+.bar i{display:block;height:100%;width:0;background:var(--sage);border-radius:9px;transition:width .5s}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.act{display:flex;gap:14px;align-items:center;text-align:right;background:var(--card);border:2px solid transparent;border-radius:22px;padding:16px 18px;cursor:pointer;font:inherit;color:inherit;box-shadow:var(--shadow);transition:.3s}
+.act .e{font-size:28px;width:52px;height:52px;border-radius:16px;background:var(--beige);display:grid;place-items:center;flex:none}
+.act small{display:block;color:var(--muted);font-size:14px;line-height:1.5}
+.act.done{border-color:var(--sage);background:#e4efe8;color:#2b3a32}.act.done .e{background:var(--sage)}
+.act.done small{color:#4d5f55}
+.voices{background:linear-gradient(var(--cream),var(--blush))}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.vc{background:var(--card);border-radius:30px;padding:26px;box-shadow:var(--shadow)}
+.vc .top{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.play{width:58px;height:58px;border-radius:50%;border:0;background:var(--sage-d);color:#fff;font-size:20px;cursor:pointer;flex:none;transition:.25s}
+.play:hover{transform:scale(1.08)}
+.wave{display:flex;gap:3px;align-items:center;height:44px;margin-bottom:10px}
+.wave i{flex:1;background:var(--sage);border-radius:3px;height:var(--h);opacity:.5;transition:opacity .3s}
+.vc.on .wave i{opacity:1;animation:eq .9s ease-in-out infinite alternate;animation-delay:calc(var(--d)*60ms)}
+@keyframes eq{to{transform:scaleY(.35)}}
+.vc p{color:var(--muted);font-size:15px;margin:0}
+.pb{height:5px;background:var(--beige);border-radius:5px;margin-top:12px;overflow:hidden}.pb i{display:block;height:100%;width:0;background:var(--sage-d)}
+.faq .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:56px}
+.acc{border-bottom:1px solid var(--beige)}
+.acc button{width:100%;background:none;border:0;font:500 19px/1.5 Cairo;color:var(--ink);text-align:right;padding:22px 0;display:flex;justify-content:space-between;gap:16px;cursor:pointer}
+.acc i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--beige);display:grid;place-items:center;font-style:normal;transition:.3s}
+.acc.open i{transform:rotate(45deg);background:var(--sage);color:#fff}
+.acc .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
+.acc .a p{overflow:hidden;color:var(--muted);margin:0}.acc.open .a{grid-template-rows:1fr}.acc.open .a p{padding-bottom:22px}
+.final{background:var(--sage-d);color:#fff;text-align:center;position:relative;overflow:hidden;padding:120px 24px 200px}
+.final h2{font-size:clamp(34px,6vw,60px)}.final p{max-width:520px;margin:0 auto 32px;opacity:.92}
+.final .btn{background:var(--cream);color:#2b3a32;font-size:19px;padding:18px 40px;position:relative;z-index:1;animation:pulse 3s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(251,247,239,.14)}}
+.final svg{position:absolute;left:0;bottom:0;width:100%;height:50%}
+.rv{opacity:0;transform:translateY(20px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:960px){.grid,.vg{grid-template-columns:1fr 1fr}.hero .wrap,.faq .wrap,.todo,.panel{grid-template-columns:1fr}.ch:nth-child(n){margin-top:0}}
+@media(max-width:600px){section{padding:64px 20px}.grid,.vg,.acts,.cols{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+[hidden]{display:none!important}[data-n]{position:relative}
+.nb{display:none;position:absolute;top:6px;inset-inline-end:6px;z-index:60;width:28px;height:28px;border-radius:50%;background:#d6455d;color:#fff;font:600 14px/1 Cairo;place-items:center;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+body.em .nb{display:grid}.nb.has{background:#3f5b4c}
+#bar{position:fixed;z-index:70;bottom:calc(14px + env(safe-area-inset-bottom,0px));inset-inline-start:14px;display:flex;gap:8px}
+#bar button,#ed button,#sum button{border:0;border-radius:99px;padding:9px 18px;font:500 14px Cairo;cursor:pointer;background:#2b3a32;color:#fff}
+#ed,#sum{position:fixed;z-index:80;left:50%;transform:translateX(-50%);width:min(520px,calc(100% - 24px));background:var(--card);color:var(--ink);border-radius:22px;padding:18px;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+#ed{bottom:calc(66px + env(safe-area-inset-bottom,0px))}#sum{bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+#ed textarea,#sum textarea{width:100%;margin:10px 0;border:1px solid var(--beige);border-radius:14px;padding:10px;font:400 15px/1.6 Cairo;background:var(--cream);color:var(--ink);resize:vertical}
+#ed div,#sum div{display:flex;gap:8px;flex-wrap:wrap}#ed .del{background:#d6455d}#ed .cl,#sum .cl{background:var(--sage-d);color:#fff}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+ <div>
+  <h1>العلاج الفردي</h1>
+  <p class="sub">مساحة آمنة لتفهم نفسك وتنمو.</p>
+  <p>جلسات فردية مع أخصائيين مرخّصين، مصمّمة حسب قصتك وإيقاعك وما تريد تغييره في حياتك.</p>
+  <a class="btn" href="#conditions">استكشف الصفحة</a>
+ </div>
+ <div class="art" role="img" aria-label="رسم لمعالجة نفسية تتحدث مع عميلة في مكتب هادئ">
+  <svg viewBox="0 0 500 440" preserveAspectRatio="xMidYMid slice"><rect width="500" height="440" fill="#f3e9d8"/><rect y="330" width="500" height="110" fill="#e4d6bd"/><circle cx="390" cy="110" r="52" fill="#f6dcd7"/><rect x="48" y="70" width="110" height="140" rx="10" fill="#fbf7ef" stroke="#d9cdb5" stroke-width="3"/><path d="M70 190c10-40 6-60 24-90M120 190c-8-30 0-50-14-76" stroke="#8fae9b" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="410" y="290" width="40" height="52" rx="8" fill="#d8a89f"/><path d="M430 290c-30-40-26-80-6-110M430 290c20-30 34-60 24-96M430 290c-4-30 6-70 0-110" stroke="#6f9482" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M90 360c0-70 20-110 70-110s70 40 70 110z" fill="#8fae9b"/><rect x="70" y="330" width="190" height="24" rx="12" fill="#c9b99b"/><circle cx="160" cy="205" r="38" fill="#e9c4a6"/><path d="M122 205c-4-44 26-58 52-50 24 6 28 30 26 50-10-22-30-30-48-28-14 2-24 12-30 28z" fill="#5a4033"/><circle cx="150" cy="208" r="2.5" fill="#2f2420"/><circle cx="170" cy="208" r="2.5" fill="#2f2420"/><path d="M152 222q8 6 16 0" stroke="#7a4a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M270 360c0-60 22-98 66-98s66 38 66 98z" fill="#f2c6c0"/><rect x="260" y="334" width="170" height="22" rx="11" fill="#d9c7a8"/><circle cx="338" cy="214" r="36" fill="#d9a888"/><path d="M300 220c-10-54 40-62 66-44 20 14 14 40 14 60-4-24-18-36-36-36-18 0-32 8-44 20z" fill="#2f2420"/><path d="M308 250c-6 20-6 44 6 60" stroke="#2f2420" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="326" cy="218" r="2.5" fill="#2f2420"/><circle cx="348" cy="218" r="2.5" fill="#2f2420"/><path d="M330 232q8 6 16 0" stroke="#7a4a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+ </div>
+</div></header>
+
+<section id="conditions"><div class="wrap">
+ <div class="sh rv"><h2>ما الذي يشغل بالك؟</h2><p>اضغط على أي بطاقة لتعرف المزيد عنها.</p></div>
+ <div class="grid" id="chg"></div>
+</div></section>
+
+<section class="signs"><div class="wrap">
+ <div class="sh rv"><h2>أسباب وعلامات يجب الانتباه لها</h2><p>اختر حالة لتتعرف على أسبابها الشائعة والعلامات التي قد تظهر.</p></div>
+ <div class="tabs" id="tabs" role="tablist"></div>
+ <div class="panel rv"><div class="scene" id="scene"></div>
+  <div><div class="cols"><div><h3>الأسباب الشائعة</h3><ul id="cau"></ul></div><div><h3>العلامات</h3><ul id="sig"></ul></div></div>
+  <p class="note">هذه المعلومات للتوعية فقط وليست تشخيصًا. إن شعرت بأي منها باستمرار، تحدّث مع أخصائي.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap todo">
+ <div class="rv"><h2>عادات يومية لصحتك النفسية</h2><p style="color:var(--muted)">خطوات صغيرة تصنع فرقًا. علّم على ما أنجزته اليوم.</p>
+  <div class="bar"><i id="pg"></i></div><small id="pt" style="color:var(--muted)"></small></div>
+ <div class="acts" id="acts"></div>
+</div></section>
+
+<section class="voices"><div class="wrap">
+ <div class="sh rv"><h2>أصوات من تجاوزوا الرحلة</h2><p>تجارب حقيقية بصوت أصحابها وبأسماء مستعارة، حفاظًا على خصوصيتهم.</p></div>
+ <div class="vg" id="vg"></div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+ <div class="sh rv"><h2>عندك أسئلة؟</h2><p>أكثر ما يسأل عنه الناس قبل أول جلسة.</p></div>
+ <div id="faq"></div>
+</div></section>
+
+<section class="final">
+ <div class="wrap"><h2>رحلتك تبدأ من هنا</h2><p>خذ الخطوة الأولى نحو عقل أكثر راحة. نحن معك.</p>
+ <button class="btn" onclick="alert('هنا صفحة الحجز')">احجز الدكتور أو الأخصائي</button></div>
+ <svg viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220c200-70 380-70 600-10s420 40 600-30v120H0z" fill="#4c6c5a"/><path d="M0 260c240-50 420-40 640 0s400 20 560-20v60H0z" fill="#5b7e69"/><circle cx="220" cy="90" r="46" fill="#f6dcd7" opacity=".85"/></svg>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const I={anx:'<path d="M6 20c4-8 8 8 12 0s8 8 12 0M34 20c4-8 8 8 12 0s8 8 12 0" stroke="#3f5b4c" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M6 36c4-8 8 8 12 0s8 8 12 0M34 36c4-8 8 8 12 0s8 8 12 0" stroke="#8fae9b" stroke-width="3" fill="none" stroke-linecap="round"/>',
+dep:'<path d="M12 28a10 10 0 0 1 20-2 7 7 0 0 1-2 14H14a8 8 0 0 1-2-12z" fill="#b9c4bd"/><path d="M18 44l-2 6M26 44l-2 6M34 44l-2 6" stroke="#8fae9b" stroke-width="3" stroke-linecap="round"/>',
+tra:'<path d="M32 50S10 36 10 22a11 11 0 0 1 22-3 11 11 0 0 1 22 3c0 14-22 28-22 28z" fill="#f2b8b0"/><path d="M30 14l-6 14 10 4-6 14" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round"/>',
+est:'<circle cx="32" cy="32" r="12" fill="#f4d58d"/><path d="M32 8v8M32 48v8M8 32h8M48 32h8M15 15l6 6M43 43l6 6M49 15l-6 6M21 43l-6 6" stroke="#e0b44c" stroke-width="3" stroke-linecap="round"/>',
+emo:'<circle cx="24" cy="32" r="14" fill="#f2b8b0" opacity=".85"/><circle cx="40" cy="32" r="14" fill="#8fae9b" opacity=".85"/>',
+ang:'<path d="M32 8c4 12 16 16 16 30a16 16 0 0 1-32 0c0-8 6-10 8-18 4 4 6 6 8-12z" fill="#e8a18f"/><path d="M32 34c3 5 8 6 8 12a8 8 0 0 1-16 0c0-4 4-6 8-12z" fill="#fbe3b5"/>'};
+const ch=[['anx','القلق والتوتر','#dfeae2','الشعور بالخوف أو التوتر المستمر وتسارع ضربات القلب وكثرة التفكير.'],
+['dep','الاكتئاب','#e7e9ee','الشعور المستمر بالحزن وفقدان الاهتمام بالأنشطة اليومية.'],
+['tra','الصدمات النفسية','#f9e1dd','التعرض لتجربة مؤلمة يسبب خوفًا وقلقًا مستمرين وصعوبة في الشعور بالأمان.'],
+['est','تقدير الذات','#fbefd0','ضعف الثقة بالنفس والشعور بعدم القيمة والخوف من الفشل أو النقد.'],
+['emo','الصعوبات العاطفية','#efe6d6','تقلبات المزاج، والتوتر، وصعوبة التحكم في المشاعر.'],
+['ang','نوبات الغضب','#fae6df','الشعور بغضب شديد ومفاجئ يصعب التحكم فيه وقد يصاحبه صراخ أو اندفاع.']];
+$('chg').innerHTML=ch.map(c=>`<button class="ch rv" aria-expanded="false"><div class="ic" style="background:${c[2]}"><svg viewBox="0 0 64 64" width="44" height="44">${I[c[0]]}</svg></div><h3>${c[1]}</h3><span style="color:var(--muted);font-size:15px">اضغط لمعرفة المزيد</span><div class="more"><b>${c[1]}</b>${c[3]}</div></button>`).join('');
+document.querySelectorAll('.ch').forEach(b=>b.onclick=()=>{b.classList.toggle('open');b.setAttribute('aria-expanded',b.classList.contains('open'))});
+
+const sg=[[0,'القلق',['ضغوط العمل أو الدراسة','تجارب خوف أو مواقف مؤلمة سابقة','قلة النوم والإفراط في تناول المنبهات','العوامل الوراثية وطبيعة الشخصية'],['القلق المفرط بشأن أمور يومية بسيطة','خفقان القلب والتوتر العضلي','صعوبة النوم أو الاستمرار فيه','تجنب مواقف أو أماكن تثير القلق']],
+[1,'الاكتئاب',['فقدان شخص عزيز أو التعرض لخسارة كبيرة','التعرض لضغوط نفسية مستمرة أو العزلة الاجتماعية','بعض التغيرات الهرمونية أو المشكلات الصحية','وجود تاريخ عائلي للإصابة بالاكتئاب'],['الشعور بالحزن أو الفراغ معظم الوقت','فقدان الاهتمام أو المتعة بالأنشطة المفضلة','التعب المستمر وتغيرات الشهية أو الوزن','الشعور بالذنب وكثرة الأفكار السلبية']],
+[2,'الصدمات',['التعرض لحوادث أو فقدان شخص بشكل مفاجئ','التعرض للعنف الجسدي أو النفسي أو التنمر','المرور بمواقف تهدد الحياة أو تثير خوفًا شديدًا','التعرض لتجارب مؤلمة أو قاسية في مرحلة الطفولة'],['استرجاع ذكريات التجربة المؤلمة بشكل متكرر وغير إرادي','الكوابيس والشعور المستمر بالخطر أو الترقب','تجنب الأماكن أو الأشخاص المرتبطين بالتجربة','الشعور بالخدر العاطفي أو صعوبة التعبير عن المشاعر']],
+[5,'الغضب',['تراكم الضغوط النفسية دون التعامل معها','التعرض لمواقف الظلم أو الإهانة','قلة النوم والإرهاق المستمر','صعوبة التعبير عن المشاعر والاحتياجات'],['سرعة الانفعال وارتفاع الصوت أو الصراخ','توتر العضلات وشد الفك','الشعور بالندم بعد نوبات الغضب','حدوث خلافات ومشكلات في العلاقات مع الآخرين']]];
+const bg=['#dfeae2','#e7e9ee','#f9e1dd','#fae6df'],ik=['anx','dep','tra','ang'];
+function tab(i){const s=sg[i];$('scene').style.background=bg[i];$('scene').innerHTML=`<svg viewBox="0 0 64 64">${I[ik[i]]}</svg>`;
+$('cau').innerHTML=s[2].map(x=>`<li>${x}</li>`).join('');$('sig').innerHTML=s[3].map(x=>`<li>${x}</li>`).join('');
+document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j==i))}
+$('tabs').innerHTML=sg.map((s,i)=>`<button class="tab" role="tab">${s[1]}</button>`).join('');
+document.querySelectorAll('.tab').forEach((t,i)=>t.onclick=()=>tab(i));tab(0);
+
+const ac=[['😴','نوم منتظم','الحفاظ على 7–9 ساعات من النوم بمواعيد ثابتة'],['🚶','مشي يومي','المشي لمدة 20 دقيقة لتحسين المزاج وتقليل التوتر.'],['🌬️','تنفس عميق','خصص 5 دقائق للتنفس ببطء وهدوء للمساعدة على الاسترخاء.'],['🤝','تواصل مع شخص تحبه','تواصل مع شخص تحبه بمكالمة أو لقاء قصير.'],['📓','تدوين المشاعر','اكتب مشاعرك وأفكارك للتعبير عنها وفهمها بشكل أفضل.'],['📵','استراحة من الشاشات','قلل استخدام الهاتف والشاشات قبل النوم بساعة.']];
+$('acts').innerHTML=ac.map(a=>`<button class="act rv" aria-pressed="false"><span class="e">${a[0]}</span><span><b>${a[1]}</b><small>${a[2]}</small></span></button>`).join('');
+function up(){const n=document.querySelectorAll('.act.done').length;$('pg').style.width=n/6*100+'%';$('pt').textContent=n==6?'أحسنت! أنجزت كل عادات اليوم 🌿':`أنجزت ${n} من 6`}
+document.querySelectorAll('.act').forEach(b=>b.onclick=()=>{b.classList.toggle('done');b.setAttribute('aria-pressed',b.classList.contains('done'));up()});up();
+
+const vo=[['سارة','مع القلق',72,'كنت أظن أن القلق جزء من شخصيتي. بعد الجلسات تعلمت أنه شيء يمكن التعامل معه.'],['أحمد','مع الاكتئاب',58,'أصعب خطوة كانت الأولى. بعدها بدأت أشعر أن هناك من يسمعني فعلًا.'],['منى','مع الضغوط',90,'تعلمت أضع حدودًا لنفسي وأنام براحة بعد شهور من الإرهاق.']];
+$('vg').innerHTML=vo.map((v,i)=>`<article class="vc rv" data-d="${v[2]}"><div class="top"><button class="play" aria-label="تشغيل صوت ${v[0]}">▶</button><div><b>${v[0]} <small style="color:var(--muted)">(اسم مستعار)</small></b><br><small style="color:var(--muted)">${v[1]} · ${Math.floor(v[2]/60)}:${String(v[2]%60).padStart(2,'0')}</small></div></div><div class="wave">${Array.from({length:32},(_,k)=>`<i style="--h:${20+Math.abs(Math.sin(k*1.7+i)*80)}%;--d:${k%10}"></i>`).join('')}</div><p>«${v[3]}»</p><div class="pb"><i></i></div></article>`).join('');
+let cur=null,tm;
+function stop(){clearInterval(tm);if(cur){cur.classList.remove('on');cur.querySelector('.play').textContent='▶';cur.querySelector('.pb i').style.width=0;cur=null}}
+document.querySelectorAll('.vc').forEach(c=>c.querySelector('.play').onclick=()=>{
+ if(cur===c){stop();return}stop();cur=c;c.classList.add('on');c.querySelector('.play').textContent='❚❚';
+ const d=+c.dataset.d;let t=0;tm=setInterval(()=>{t+=.25;c.querySelector('.pb i').style.width=Math.min(100,t/d*100)+'%';if(t>=d)stop()},250)});
+
+const fq=[['هل ما أقوله في الجلسة سري؟','نعم. جلساتك وبياناتك خاصة، ولا يُكسر السر إلا في حالات نادرة فيها خطر جسيم على سلامتك أو سلامة غيرك.'],['كم تستغرق الجلسة؟','حوالي 50 دقيقة، بالفيديو أو الصوت أو الدردشة، في وقت يناسبك.'],['كيف أختار المعالج المناسب؟','تصفح الملفات حسب التخصص والخبرة والسعر. وإن لم ترتح في الجلسة الأولى يمكنك التحويل لمعالج آخر دون تكلفة إضافية.'],['كم تستغرق مدة العلاج؟','تختلف حسب هدفك. يلاحظ كثيرون تحسنًا خلال 6 إلى 12 جلسة، وقد يحتاج العمل الأعمق وقتًا أطول، وتراجعان التقدم معًا.']];
+$('faq').innerHTML=fq.map((q,i)=>`<div class="acc ${i?'':'open'}"><button aria-expanded="${!i}">${q[0]}<i>+</i></button><div class="a"><p>${q[1]}</p></div></div>`).join('');
+document.querySelectorAll('.acc button').forEach(b=>b.onclick=()=>{const a=b.parentElement;a.classList.toggle('open');b.setAttribute('aria-expanded',a.classList.contains('open'))});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+</script>
+</body>
+</html>
